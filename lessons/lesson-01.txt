@@ -1,0 +1,2 @@
+My first DevOps lesson
+I am learning Linux and Git
